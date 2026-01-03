@@ -17,5 +17,5 @@ thiserror = "2"
 dirs = "6"
 
 [target.'cfg(windows)'.dependencies]
-windows-registry = "0.5"
-windows-result = "0.3"
+windows-registry = "0.6.1"
+windows-result = "0.4.1"
